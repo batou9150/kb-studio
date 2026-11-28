@@ -164,7 +164,6 @@ export const Explorer: React.FC<ExplorerProps> = ({
             <input
               id="folder-upload"
               type="file"
-              // @ts-expect-error webkitdirectory is not in the type definitions
               webkitdirectory=""
               style={{ display: 'none' }}
               onChange={(e) => {
